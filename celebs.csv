@@ -1,0 +1,501 @@
+Name;X_Handle;IG_Handle
+Cristiano Ronaldo;Cristiano;cristiano
+Lionel Messi;LeoMessi;leomessi
+Taylor Swift;taylorswift13;taylorswift
+Kylie Jenner;KylieJenner;kyliejenner
+Selena Gomez;selenagomez;selenagomez
+Dwayne Johnson;TheRock;therock
+Ariana Grande;ArianaGrande;arianagrande
+Kim Kardashian;KimKardashian;kimkardashian
+Justin Bieber;justinbieber;justinbieber
+Beyoncé;Beyonce;beyonce
+Neymar Jr.;neymarjr;neymarjr
+Kendall Jenner;KendallJenner;kendalljenner
+Billie Eilish;BillieEilish;billieeilish
+Zendaya;Zendaya;zendaya
+Khloé Kardashian;KhloeKardashian;khloekardashian
+Serena Williams;serenawilliams;serenawilliams
+Miley Cyrus;MileyCyrus;mileycyrus
+Gigi Hadid;GigiHadid;gigihadid
+Chris Hemsworth;chrishemsworth;chrishemsworth
+Shawn Mendes;ShawnMendes;shawnmendes
+Caitriona Balfe;caitrionambalfe;caitrionambalfe
+Emily Ratajkowski;emrata;emrata
+Conor McGregor;TheNotoriousMMA;thenotoriousmma
+Post Malone;PostMalone;postmalone
+LeBron James;KingJames;kingjames
+Rihanna;Rihanna;badgirlriri
+Tom Holland;TomHolland1996;tomholland2013
+Ellen DeGeneres;EllenDeGeneres;ellendegeneres
+PewDiePie;PewDiePie;pewdiepie
+Stephen A. Smith;stephenasmith;stephenasmith
+Duolingo;duolingo;duolingo
+Jeffree Star;JeffreeStar;jeffreestar
+David Dobrik;DavidDobrik;daviddobrik
+Addison Rae;AddisonRae;addisonre
+Kevin Hart;KevinHart4real;kevinhart4real
+Lady Gaga;LadyGaga;ladygaga
+Snoop Dogg;SnoopDogg;snoopdogg
+Oprah Winfrey;Oprah;oprah
+Will Smith;WillSmith;willsmith
+ESPN;espn;espn
+Eminem;Eminem;eminem
+Cameron Dallas;CameronDallas;camerondallas
+Nas Daily;NasDaily;nasdaily
+Katy Perry;katyperry;katyperry
+Nikki Glaser;NikkiGlaser;nikkiglaser
+Hailey Bieber;haileybieber;haileybieber
+Charli D'Amelio;CharliDamelio;charlidamelio
+MrBeast;MrBeast;mrbeast
+Colin Cowherd;ColinCowherd;colincowherd
+Olivia Rodrigo;OliviaRodrigo;oliviarodrigo
+Sophie Turner;SophieTurner;sophiet
+Margot Robbie;MargotRobbie;margotrobbie
+Jimmy Fallon;JimmyFallon;jimmyfallon
+The Ellen Show;TheEllenShow;theellenshow
+Skip Bayless;RealSkipBayless;skipbayless
+Sabrina Carpenter;SabrinaAnnLynn;sabrinacarpenter
+Victoria's Secret;VictoriasSecret;victoriassecret
+Dixie D'Amelio;DixieDamelio;dixiedamelio
+CaseOh;CaseOh_;caseoh_
+Dan Orlovsky;DanOrlovsky7;danorlovsky7
+Travis Scott;trvisXX;travisscott
+Loren Gray;lorengray;loren
+Syra;SyraSays;syra_says
+Conan O'Brien;ConanOBrien;conanobrien
+HasanAbi;hasanabi;hasanabi
+Adrian Wojnarowski;wojespn;wojespn
+The Weeknd;TheWeeknd;theweeknd
+Dua Lipa;Dualipa;dualipa
+Avani Gregg;Avani;avani
+Corpse Husband;CorpseHusband;corpse_husband
+Shams Charania;ShamsCharania;shamscharania
+Harry Styles;Harry_Styles;harrystyles
+Kim Petras;KimPetras;kimpetras
+Tom Hiddleston;TomHiddleston;tomhiddleston
+The Late Show;ColbertLateShow;colbertlateshow
+Tim Dillon;TimJDillon;timdillon
+Kevin Wildes;KevinWildes;kevinwildes
+Lizzo;Lizzo;lizzo
+Bella Hadid;BellaHadid;bellahadid
+Jason Derulo;jasonderulo;jasonderulo
+Whitney Cummings;WhitneyCummings;whitney_cum
+Pat McAfee;PatMcAfeeShow;patmcafee
+Doja Cat;DojaCat;dojacat
+Anwar Hadid;AnwarHadid;anwarhadid
+Florence Pugh;Florence_Pugh;florencepugh
+Trevor Noah;Trevornoah;trevornoah
+Ryan Reynolds;VancityReynolds;ryanreynolds
+Underdog Story;UnderdogStory;underdogstory
+Megan Thee Stallion;MeganTheeStallion;megantheestallion
+Alessia Cara;AlessiaCara;alessiacara
+Jack Harlow;jackharlow;jackharlow
+Lil Nas X;LilNasX;lilnasx
+Paul Pierce;paulpierce34;paulpierce34
+Jennifer Lopez;JLo;jlo
+Nicki Minaj;NickiMinaj;nickiminaj
+Khaled;Khaled;khaled
+Cardi B;iamcardib;iamcardib
+Kevin Systrom;kevs;kevs
+Virat Kohli;imVkohli;virat.kohli
+Priyanka Chopra;PriyankaChopra;priyankachopra
+Demi Lovato;DemiLovato;ddlovato
+Drake;Drake;champagnepapi
+Jennifer Aniston;JenniferAniston;jenniferaniston
+Chris Evans;ChrisEvans;chris_evans
+Robert Downey Jr.;RobertDowneyJr;robertdowney
+Scarlett Johansson;scarlettjohansson;scarjo
+Emma Watson;EmmaWatson;emmawatson
+Leonardo DiCaprio;LeoDiCaprio;leonardodicaprio
+Brad Pitt;BradPitt;bradpitt
+Angelina Jolie;AngelinaJolie;angelinajolie
+Johnny Depp;JohnnyDepp;johnnydepp
+Anne Hathaway;AnneHathaway;annehathaway
+Ryan Gosling;RyanGosling;ryangosling
+Zac Efron;ZacEfron;zacefron
+Channing Tatum;ChanningTatum;channingtatum
+Blake Lively;BlakeLively;blakelively
+Gwyneth Paltrow;GwynethPaltrow;gwynethpaltrow
+Reese Witherspoon;ReeseW;reese
+Sandra Bullock;SandraBullock;sandrabullock
+Julia Roberts;JuliaRoberts;juliaroberts
+Meryl Streep;MerylStreep;merylstreep
+Viola Davis;violadavis;violadavis
+Octavia Spencer;OctaviaSpencer;octaviaspencer
+Zoe Saldana;ZoeSaldana;zoesaldana
+Halle Berry;HalleBerry;halleberry
+Idris Elba;IdrisElba;idriselba
+Michael B. Jordan;MichaelB4Jordan;michaelb4jordan
+Chadwick Boseman;ChadwickBoseman;kingChadwick
+Dev Patel;DevPatel;devpatel
+Riz Ahmed;RizAhmed;rizahmed
+Andrew Garfield;AndrewGarfield;andrew_garfield
+Timothée Chalamet;RealChalamet;timotheechalamet
+Jacob Elordi;JacobElordi;jacobelordi
+Regé-Jean Page;RegéPage;regejeanpage
+Henry Cavill;HenryCavill;henrycavill
+Ben Affleck;BenAffleck;benaffleck
+Christian Bale;ChristianBale;christianbale
+Ryan Reynolds (duplicate);VancityReynolds;vancityreynolds
+Chris Pratt;PrattDaddy;prattprattpratt
+Mark Ruffalo;MarkRuffalo;markruffalo
+Chris Hemsworth (duplicate);chrishemsworth;chrishemsworth
+Paul Rudd;PaulRudd;prudd
+Sebastian Stan;SebastianStan;imsebastianstan
+Anthony Mackie;AnthonyMackie;anthonymackie
+Don Cheadle;DonCheadle;doncheadle
+Jeremy Renner;JeremyRenner;jeremyrenner
+Elizabeth Olsen;ElizabethOlsen;elizolsen
+Paul Bettany;PaulBettany;paulbettany
+Brie Larson;BrieLarson;brielarson
+Karen Gillan;KarenGillan;karengillan
+Pom Klementieff;PomKlementieff;pomklementieff
+Dave Bautista;DaveBautista;davebautista
+Zoe Saldaña (duplicate);ZoeSaldana;zoesaldana
+Vin Diesel;VinDiesel;vindiesel
+Dwayne Johnson (duplicate);TheRock;therock
+Jason Momoa;JasonMomoa;jasonmomoa
+Ray Fisher;Ray8Fisher;ray8fisher
+Amber Heard;realamberheard;amberheard
+Patrick Wilson;PatrickWilson73;patrickwilson73
+Yahya Abdul-Mateen II;YahyaAbdulM2;yahyamateenii
+Elon Musk (X heavy);elonmusk;N/A
+Barack Obama;BarackObama;N/A
+Narendra Modi;narendramodi;N/A
+Joe Biden;Potus;N/A
+Kamala Harris;KamalaHarris;N/A
+Donald Trump;realDonaldTrump;N/A
+Taylor Swift (duplicate);taylorswift13;taylorswift
+Rihanna (duplicate);Rihanna;badgirlriri
+Lady Gaga (duplicate);LadyGaga;ladygaga
+Justin Bieber (duplicate);justinbieber;justinbieber
+Katy Perry (duplicate);katyperry;katyperry
+Ariana Grande (duplicate);ArianaGrande;arianagrande
+Selena Gomez (duplicate);selenagomez;selenagomez
+Demi Lovato (duplicate);DemiLovato;ddlovato
+Drake (duplicate);Drake;champagnepapi
+Post Malone (duplicate);PostMalone;postmalone
+The Weeknd (duplicate);TheWeeknd;theweeknd
+Beyoncé (duplicate);Beyonce;beyonce
+Nicki Minaj (duplicate);NickiMinaj;nickiminaj
+Cardi B (duplicate);iamcardib;iamcardib
+Megan Thee Stallion (duplicate);MeganTheeStallion;megantheestallion
+Lil Nas X (duplicate);LilNasX;lilnasx
+Doja Cat (duplicate);DojaCat;dojacat
+Travis Scott (duplicate);trvisXX;travisscott
+Sabrina Carpenter (duplicate);SabrinaAnnLynn;sabrinacarpenter
+Olivia Rodrigo (duplicate);OliviaRodrigo;oliviarodrigo
+Billie Eilish (duplicate);BillieEilish;billieeilish
+Shawn Mendes (duplicate);ShawnMendes;shawnmendes
+Miley Cyrus (duplicate);MileyCyrus;mileycyrus
+Harry Styles (duplicate);Harry_Styles;harrystyles
+Dua Lipa (duplicate);Dualipa;dualipa
+Lizzo (duplicate);Lizzo;lizzo
+Jason Derulo (duplicate);jasonderulo;jasonderulo
+Jack Harlow (duplicate);jackharlow;jackharlow
+Alessia Cara (duplicate);AlessiaCara;alessiacara
+Kim Petras (duplicate);KimPetras;kimpetras
+Eminem (duplicate);Eminem;eminem
+Snoop Dogg (duplicate);SnoopDogg;snoopdogg
+Khaled (duplicate);Khaled;khaled
+Virat Kohli (duplicate);imVkohli;virat.kohli
+Priyanka Chopra (duplicate);PriyankaChopra;priyankachopra
+Jennifer Lopez (duplicate);JLo;jlo
+Deepika Padukone;DeepikaPadukone;deepikapadukone
+Alia Bhatt;aliaa06;aliaabhatt
+Shah Rukh Khan;iamsrk;iamsrk
+Amitabh Bachchan;SrBachchan;amitabhbachchan
+Akshay Kumar;akshaykumar;akshaykumar
+Salman Khan;BeingSalmanKhan;beingsalmankhan
+Aishwarya Rai;aishwaryaraibac;aishwaryaraibachchan
+Katrina Kaif;KatrinaKaif;katrinakaif
+Anushka Sharma;AnushkaSharma;anushkasharma
+Varun Dhawan;Varun_dvn;varundvn
+Shraddha Kapoor;shraddhaKapoor;shraddhakapoor
+Jacqueline Fernandez;JacquelieneJ4;jacqueli
+Sunny Leone;SunnyLeone;sunnyleone1
+Emma Watson (duplicate);EmmaWatson;emmawatson
+Anne Hathaway (duplicate);AnneHathaway;annehathaway
+Blake Lively (duplicate);BlakeLively;blakelively
+Gwyneth Paltrow (duplicate);GwynethPaltrow;gwynethpaltrow
+Reese Witherspoon (duplicate);ReeseW;reese
+Sandra Bullock (duplicate);SandraBullock;sandrabullock
+Julia Roberts (duplicate);JuliaRoberts;juliaroberts
+Meryl Streep (duplicate);MerylStreep;merylstreep
+Viola Davis (duplicate);violadavis;violadavis
+Octavia Spencer (duplicate);OctaviaSpencer;octaviaspencer
+Zoe Saldana (duplicate);ZoeSaldana;zoesaldana
+Halle Berry (duplicate);HalleBerry;halleberry
+Idris Elba (duplicate);IdrisElba;idriselba
+Michael B. Jordan (duplicate);MichaelB4Jordan;michaelb4jordan
+Chadwick Boseman (duplicate);ChadwickBoseman;kingChadwick
+Dev Patel (duplicate);DevPatel;devpatel
+Riz Ahmed (duplicate);RizAhmed;rizahmed
+Andrew Garfield (duplicate);AndrewGarfield;andrew_garfield
+Timothée Chalamet (duplicate);RealChalamet;timotheechalamet
+Jacob Elordi (duplicate);JacobElordi;jacobelordi
+Regé-Jean Page (duplicate);RegéPage;regejeanpage
+Henry Cavill (duplicate);HenryCavill;henrycavill
+Ben Affleck (duplicate);BenAffleck;benaffleck
+Christian Bale (duplicate);ChristianBale;christianbale
+Ryan Reynolds (duplicate);VancityReynolds;vancityreynolds
+Chris Pratt (duplicate);PrattDaddy;prattprattpratt
+Mark Ruffalo (duplicate);MarkRuffalo;markruffalo
+Chris Hemsworth (duplicate);chrishemsworth;chrishemsworth
+Paul Rudd (duplicate);PaulRudd;prudd
+Sebastian Stan (duplicate);SebastianStan;imsebastianstan
+Anthony Mackie (duplicate);AnthonyMackie;anthonymackie
+Don Cheadle (duplicate);DonCheadle;doncheadle
+Jeremy Renner (duplicate);JeremyRenner;jeremyrenner
+Elizabeth Olsen (duplicate);ElizabethOlsen;elizolsen
+Paul Bettany (duplicate);PaulBettany;paulbettany
+Brie Larson (duplicate);BrieLarson;brielarson
+Karen Gillan (duplicate);KarenGillan;karengillan
+Pom Klementieff (duplicate);PomKlementieff;pomklementieff
+Dave Bautista (duplicate);DaveBautista;davebautista
+Vin Diesel (duplicate);VinDiesel;vindiesel
+Jason Momoa (duplicate);JasonMomoa;jasonmomoa
+Ray Fisher (duplicate);Ray8Fisher;ray8fisher
+Amber Heard (duplicate);realamberheard;amberheard
+Patrick Wilson (duplicate);PatrickWilson73;patrickwilson73
+Yahya Abdul-Mateen II (duplicate);YahyaAbdulM2;yahyamateenii
+Robert Pattinson;RobSpatz;robpattinson
+Kristen Stewart;Kstew;kstewstew
+Taylor Lautner;TaylorLautner;taylorlautner
+Kristen Bell;KristenAnnieBell;kristenanniebell
+Mila Kunis;MilaKunis;milakunis
+Amanda Seyfried;Mingey;mingey
+Emma Stone;EmmaStone;emmastone
+Shailene Woodley;shailenew;shailenewoodley
+Lily Collins;LilyCollins;lilyjcollins
+Vanessa Hudgens;VanessaHudgens;vanessahudgens
+Ashley Tisdale;AshleyTisdale;ashleytisdale
+Zac Efron (duplicate);ZacEfron;zacefron
+Channing Tatum (duplicate);ChanningTatum;channingtatum
+Joseph Gordon-Levitt;JGL;jgle
+Jake Gyllenhaal;JakeGyllenhaal;jakegyllenhaal
+Ryan Gosling (duplicate);RyanGosling;ryangosling
+Bradley Cooper;BradleyCooper;bradleycooper
+Ryan Gosling (duplicate);RyanGosling;ryangosling
+Chris Pine;ChrisPine;chris_pine
+Zachary Quinto;ZacharyQuinto;zacharyquinto
+Chris Pratt (duplicate);PrattDaddy;prattprattpratt
+Paul Walker (legacy);N/A;paulwalker
+Vin Diesel (duplicate);VinDiesel;vindiesel
+Tyrese Gibson;Tyrese;tyrese
+Ludacris;Ludacris;ludacris
+Dwayne Johnson (duplicate);TheRock;therock
+Jason Statham;JasonStatham;jasonstatham
+Scott Eastwood;ScottEastwood;scottEastwood
+Kurt Russell;KurtRussell;kurt_russell
+Charlize Theron;CharlizeAfrica;charlizetheron
+Margot Robbie (duplicate);MargotRobbie;margotrobbie
+Eva Mendes;EvaMendes;evamendes
+Salma Hayek;SalmaHayek;salmahayek
+Penélope Cruz;PenelopeCruz;penelopecruz
+Jennifer Lopez (duplicate);JLo;jlo
+Sofía Vergara;SofiaVergara;sofiavergara
+Scarlett Johansson (duplicate);scarlettjohansson;scarjo
+Gal Gadot;GalGadot;gal_gadot
+Anne Hathaway (duplicate);AnneHathaway;annehathaway
+Zoe Saldaña (duplicate);ZoeSaldana;zoesaldana
+Emma Watson (duplicate);EmmaWatson;emmawatson
+Millie Bobby Brown;MillieBobbyB;milliebobbybrown
+Sadie Sink;SadieSink_;sadiesink_
+Finn Wolfhard;FinnWolfhard;finnwolfhardofficial
+Noah Schnapp;NoahSchnapp;noahschnapp
+Caleb McLaughlin;calm;calm
+Gaten Matarazzo;GatenM;gatenm
+David Harbour;David_Harbour;davidharbour
+Winona Ryder;WinonaRyder;winonaryder
+Natalia Dyer;NataliaDyer;nataliadyer
+Charlie Heaton;CharlieHeaton;charlieheaton
+Joe Keery;joekeery;joekeery
+Maya Hawke;MayaHawke;mayahawke
+Billie Eilish (duplicate);BillieEilish;billieeilish
+Asa Butterfield;AsaButterfield;asa_butterfield
+Anya Taylor-Joy;AnyaTaylorJoy;anyataylorjoy
+Aurora Perrineau;AuroraP;auroraperrineau
+Amma Asante;AmmaAsante;ammaasante
+Edward Norton;EdwardNorton;edwardnorton_official
+Naomi Watts;NaomiWatts;naomiwatts
+Nicole Kidman;NicoleKidman;nicolekidman
+Reese Witherspoon (duplicate);ReeseW;reese
+Laura Dern;LauraDern;lauradern
+Jennifer Aniston (duplicate);JenniferAniston;jenniferaniston
+Courteney Cox;Cox;cox
+Lisa Kudrow;LisaKudrow;lisakudrow
+Matt LeBlanc;MattLeBlanc;matt_leblanc
+Matthew Perry (legacy);MatthewPerry;N/A
+David Schwimmer;DavidSchwimmer;davidschwimmer
+Lisa Kudrow (duplicate);LisaKudrow;lisakudrow
+Jennifer Aniston (duplicate);JenniferAniston;jenniferaniston
+Courteney Cox (duplicate);Cox;cox
+Matt LeBlanc (duplicate);MattLeBlanc;matt_leblanc
+David Schwimmer (duplicate);DavidSchwimmer;davidschwimmer
+Conan O'Brien (duplicate);ConanOBrien;conanobrien
+Jimmy Fallon (duplicate);JimmyFallon;jimmyfallon
+Jimmy Kimmel;JimmyKimmelLive;jimmykimmel
+James Corden;JamesCorden;jamescorden
+Seth Meyers;SethMeyers;sethmeyers
+Stephen Colbert;StephenAtHome;stephen Colbert
+Trevor Noah (duplicate);Trevornoah;trevornoah
+Hasan Minhaj;hasanminhaj;hasanminhaj
+Amy Schumer;AmySchumer;amyschumer
+Tig Notaro;TigNotaro;tignotaro
+Hannah Gadsby;HannahGadsby;hannahgadsby
+Ali Wong;AliWong;aliwong
+John Mulaney;JohnMulaney;johnmulaney
+Nate Bargatze;NateBargatze;natebargatze
+Shane Gillis;ShaneGillis;shanegillis
+Andrew Schulz;AndrewSchulz;andoz Schulz
+Kevin Hart (duplicate);KevinHart4real;kevinhart4real
+Will Smith (duplicate);WillSmith;willsmith
+Eddie Murphy;EddieMurphy;eddie_murphy
+Chris Rock;ChrisRock;chrisrock
+Dave Chappelle;DaveChappelle;davechappelle
+Kevin James;KevinJames;kevinhart4real
+Adam Sandler;AdamSandler;adamsandler
+Rob Schneider;RobSchneider;robscneider
+David Spade;DavidSpade;davidspade
+Nick Swardson;NickSwardson;nickswardson
+Whitney Cummings (duplicate);WhitneyCummings;whitney_cum
+Bill Burr;BillBurr;billburr
+Joe Rogan;joerogan;joerogan
+Russell Peters;RussellPeters;russellpeters
+Anjelah Johnson;AnjelahJohnson;anjelahjohnson
+Iliza Shlesinger;iliza;iliza
+ Nikki Glaser (duplicate);NikkiGlaser;nikkiglaser
+Tim Dillon (duplicate);TimJDillon;timdillon
+Theo Von;TheoVon;theovon
+Bert Kreischer;BertKreischer;bertkreischer
+Tom Segura;TomSegura;tomsegura
+Christina P;ChristinaP;christinapa
+Ms. Pat;MsPat;mspatcomedy
+Roy Wood Jr.;RoyWoodJr;roywoodjr
+DL Hughley;DLHughley;dlhughleydotcom
+Deon Cole;DeonCole;deon
+ Earthquake;Earthquake;earthquake_quake
+Chauncey Leopardi;ChaunceyLeopardi;chaunceyleopardi
+Mark Normand;MarkNorm;marknorm
+Shane Torres;ShaneTorres;shanetorrescomedy
+Dan Soder;DanSoder;dansoder
+Sam Morril;SamMorril;sammorril
+Big Jay Oakerson;BigJayOakerson;bigjayoakerson
+Jim Norton;JimNorton;jim_norton
+Louis C.K.;LouisCK;louisck
+Hannibal Buress;HannibalBuress;hannibalburess
+Jerrod Carmichael;Jerrod;jerrodcarmichael
+W. Kamau Bell;MrKamauBell;wkamau
+Ronny Chieng;RonnyChieng;ronnychieng
+Michael Che;MichaelChe;michaelche
+Colin Jost;ColinJost;colinjost
+Leslie Jones;LeslieJones;lesdoggg
+Keegan-Michael Key;KeeganMKey;keeganmkey
+Jordan Peele;JordanPeele;jordanpeele
+ Issa Rae;IssaRae;issarae
+ Tiffany Haddish;TiffanyHaddish; tiffanyhaddish
+ Wanda Sykes;WandaSykes; wandasykes
+Whoopi Goldberg;WhoopiGoldberg; whoopigoldberg
+Roseanne Barr; RoseanneBarr; therealroseanne
+Rosie O'Donnell; Rosie; rosie
+Ellen DeGeneres (duplicate);EllenDeGeneres;ellendegeneres
+Oprah Winfrey (duplicate);Oprah;oprah
+Dr. Phil;DrPhil; drphil
+Dr. Oz;DrOz; dr_oz
+Rachael Ray; RachaelRay; rachaelray
+Guy Fieri;GuyFieri; guyfieri
+Gordon Ramsay;GordonRamsay; gordonramsayofficial
+Jamie Oliver;JamieOliver; jamieoliver
+Padma Lakshmi;PadmaLakshmi; padmalakshmi
+Tom Colicchio;TomColicchio; tomcolicchio
+Anne Burrell;AnneBurrell; chefanneburrell
+Bobby Flay;BobbyFlay; bobbyflay
+Marcus Samuelsson;MarcusCooks; marcussamuelsson
+Carla Hall;CarlaHall; karlaha11
+Stephanie Izard;ChefSteph; chefstephiz
+Christian Petroni;ChristianPetroni; christianpetroni
+Geoffrey Zakarian;GeoffreyZakarian; geoffreyzakarian
+Scott Conant;ScottConant; scottconant
+Amanda Freitag;AmandaFreitag; amandafreitag
+Tiffani Thiessen;TiffaniThiessen; tiffanithiessen
+Christina Tosi;ChefChristina; chefchristinatosi
+Dominique Crenn;DominiqueCrenn; dominiquecrenn
+Massimo Bottura;MassimoBottura; massimobottura
+René Redzepi; ReneRedzepi; reneredzepi
+Grant Achatz;GrantAchatz; grantachatz
+Thomas Keller;ThomasKeller; thomasjkeller
+Daniel Boulud;DanielBoulud; danielboulud
+Eric Ripert;EricRipert; ericripert
+David Chang;DavidChang; davidchang
+José Andrés;JoséAndrés; joseandres
+Momofuku;Momofuku; momofuku
+Nobu Matsuhisa;Nobu; nobumatsuhisa
+Wolfgang Puck;WolfgangPuck; wolfgangpuck
+Mario Batali (legacy);MarioBatali; mariobatali
+Anthony Bourdain (legacy);AnthonyBourdain; anthonybourdain
+Guy Fieri (duplicate);GuyFieri;guyfieri
+Paula Deen;Paula_Deen; pauladeen
+Rachael Ray (duplicate);RachaelRay;rachaelray
+Bobby Flay (duplicate);BobbyFlay;bobbyflay
+Ina Garten;inagarten; inagarten
+Alton Brown;AltonBrown; altonbrown
+Ted Allen;TedAllen; tedallen
+Andrew Zimmern;AndrewZimmern; chefzimmern
+Adam Richman;AdamRichman; adamrichman
+Sonny Side; SonnySide; sonnysides
+Binging with Babish;BingingwithBabish; babishculinaryuniverse
+Tasty;Tasty; tasty
+Bon Appétit;BonAppetit; bonappetit
+Food Network;FoodNetwork; foodnetwork
+Allrecipes;Allrecipes; allrecipes
+Delish;Delish; delish
+Epicurious;Epicurious; epicurious
+Serena Wolf;SerenaWolf; serenaswolf
+Ayesha Curry; AyeshaCurry; ayesha
+Giada De Laurentiis;GiadaDeLaurentiis; giadadelaurentiis
+Ree Drummond;ThePioneerWoman; thepioneerwoman
+Trisha Yearwood;TrishaYearwood; trishayearwood
+Nancy Fuller;NancyFuller; nancyfuller
+Katie Lee;KatieLee; katieleebiegel
+Jeff Mauro;JeffMauro; jeffmauro
+Genevieve Ko;GenevieveKo; genevievko
+Molly Yeh;MollyYeh; mynameismolly
+Claire Saffitz;ClaireSaffitz; claire_saffitz
+Carolina Gelen;CarolinaGelen; carolinagelen
+J. Kenji López-Alt;kenjilopezalt; kenjilopezalt
+Deb Perelman;debperelman; debperelman
+Hetty McKinnon;HettyMcKinnon; hettymckinnon
+Sohla El-Waylly;SohlaElWaylly; sohlalala
+Alison Roman;alisoneroman; alisonroman
+Mandy Lee;MandyLeeFood; mandy_lee_food
+Chungah Rhee;DamnDelicious; damn_delicious
+Half Baked Harvest;HalfBakedHarvest; halfbakedharvest
+Pinch of Yum;PinchofYum; pinchofyum
+Minimalist Baker;MinimalistBaker; minimalistbaker
+Oh She Glows;OhSheGlows; ohsheglows
+Ambitious Kitchen;AmbitiousKitchen; ambitiouskitchen
+Cookie and Kate;CookieandKate; cookieandkate
+Love and Lemons;LoveandLemons; loveandlemons
+Food52;Food52; food52
+Serious Eats;SeriousEats; seriouseats
+Smitten Kitchen;smittenkitchen; smittenkitchen
+The Pioneer Woman (duplicate);ThePioneerWoman;thepioneerwoman
+Jo Cooks;JoCooks; jocooks
+Little Spice Jar;LittleSpiceJar; littlespicejar
+The Modern Proper;TheModernProper; themodernproper
+Half Tablespoon;HalfTablespoon; halftablespoon
+Playful Gourmet;PlayfulGourmet; playfulgourmet
+Damn Delicious (duplicate);DamnDelicious;damn_delicious
+Easy Chicken Recipes;EasyChickenRecipes; easychickenrecipes
+The Girl on Bloor;TheGirlOnBloor; thegirlonbloor
+That Low Carb Life;ThatLowCarbLife; thatlowcarblife
+Wholesome Yum;WholesomeYum; wholesomeyum
+Keto Connect;KetoConnect; ketoconnect
+Diet Doctor;DietDoctor; dietdoctor
+My Keto Kitchen;MyKetoKitchen; myketokitchen
+Headbanger's Kitchen;HeadbangersKitchen; headbangerskitchen
+Keto Gasm;KetoGasm; ketogasm
+Peace Love and Low Carb;PeaceLoveLowCarb; peacetoleravel
+I Breathe I'm Hungry;IBreatheImHungry; ibreatheimhungry
+Low Carb Yum;LowCarbYum; lowcarbyum
